@@ -10,17 +10,13 @@
   "icons": [
     {
       "src": "Square150x150Logo.scale-100.png",
-      "sizes": "150x150",
-      "type": "image/png"
-    },
-    {
-      "src": "Square150x150Logo.scale-200.png",
-      "sizes": "300x300",
-      "type": "image/png"
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "Square150x150Logo.scale-400.png",
-      "sizes": "600x600",
+      "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
     }
